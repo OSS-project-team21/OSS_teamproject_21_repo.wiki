@@ -58,4 +58,6 @@ UX는 정수 숫자를 입력하게 함으로 소통할 수 있도록 하였습�
 
 저장된 파일을 불러와 함수에 더하는 불러오기 기능
 
-oss_로드함수
+
+<img width="279" alt="oss_로드함수" src="https://user-images.githubusercontent.com/74284597/167421756-cca212d5-76f1-4086-93f1-17c124af9a26.png">
+
